@@ -4,7 +4,7 @@ Este aplicativo instala **o mod de idioma**, não o jogo.
 
 ## Antes do mod
 
-1. Instale o cliente **Gran Saga RU** pelo **4game**.
+1. Baixe e instale o cliente **Gran Saga RU** pela [**página oficial do 4game**](https://ru.4game.ru/gransaga/).
 2. Deixe o 4game concluir as atualizações.
 3. Abra o jogo uma vez até a tela inicial para baixar os dados iniciais.
 4. Feche o jogo.
@@ -53,6 +53,7 @@ e a abertura em um perfil de jogo totalmente novo ainda precisam de teste no jog
 
 ## English
 
+Download Gran Saga RU from the [official 4game page](https://ru.4game.ru/gransaga/).
 Install and update **Gran Saga RU through 4game first**, start it once up to the
 title screen, then close it. Extract the full mod ZIP, run `GranSagaLanguages.exe`,
 select the game folder, check compatibility, choose a language and apply.

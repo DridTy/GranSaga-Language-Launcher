@@ -8,30 +8,29 @@
 
 **COMMUNITY TRANSLATION · PT-BR / ENGLISH · WINDOWS X64**
 
-`v0.4.2 STORY PREVIEW` · `GRAN SAGA RU / 4GAME` · `PARTIAL TRANSLATION`
+`v0.4.5 TRANSLATION PREVIEW` · `GRAN SAGA RU / 4GAME` · `PARTIAL TRANSLATION`
 
-[**DOWNLOAD v0.4.2 — COMPLETE ZIP**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.2-story-preview/GranSagaLocalizer-v0.4.2-story-preview.zip) · [RELEASE NOTES](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.2-story-preview) · [GAMEBANANA](https://gamebanana.com/tools/24612)
+[**DOWNLOAD v0.4.5 — COMPLETE ZIP**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.5-review-preview/GranSagaLocalizer-v0.4.5-review-preview.zip) · [RELEASE NOTES](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.5-review-preview) · [GAMEBANANA](https://gamebanana.com/tools/24612)
 
-A community language-mod installer for **Gran Saga RU**, with English and Brazilian Portuguese translations. Requires the official Russian client installed and updated through **4game**.
+A community language-mod installer for **Gran Saga RU**, with English and Brazilian Portuguese translations. Requires the official Russian client installed and updated through [**4game — official Gran Saga RU page**](https://ru.4game.ru/gransaga/).
 
-## Story update
+## Translation update — v0.4.5
 
-The v0.4.2 release expands cinematic subtitles, side quests, character conversations and other story dialogue, while retaining the expanded menus.
+All **71,352 originally Russian dialogue records** in the inspected story database are translated in both Brazilian Portuguese and English. The database contains 72,936 records overall, including 1,584 neutral records.
 
-| Dialogue records | Brazilian Portuguese | English |
-|---|---:|---:|
-| Added since v0.4.1 | 55,124 | 56,600 |
-| Translated in the story dialogue database | 71,250 | 71,326 |
+- **v0.4.4:** 3,248 additional PT-BR text fields and 2,015 English text fields translated compared with v0.4.3.
+- **v0.4.5:** 225 interface source strings reviewed in both languages, correcting **209 English and 165 PT-BR interface records**, plus **44 English and 78 PT-BR NDB table fields**.
+- Launcher artwork trails fixed when maximizing or resizing the window.
 
-Counts include repeated lines and refer to the inspected dialogue database, not every text resource in the game. Includes **157 manually reviewed dialogue records in both languages**, plus corrections to two Liberation tutorial prompts and the auto-attack prompt.
+The v0.4.5 changes improve existing translations; they do not add newly covered Russian fields compared with v0.4.4. Counts include repeated entries. Story coverage refers to the inspected dialogue database, not every resource in the game.
 
-Most translations are **machine-generated drafts** and still need editing. Some Russian text, awkward wording, inconsistent names or clipped labels may remain. This is not a fully translated or fully reviewed game. Players have tested samples of story dialogue and combat in both languages; the entire campaign has not been verified in-game.
+Most translations include **machine-generated drafts** and still need editing. Some text embedded in images remains untranslated. Awkward wording, inconsistent names and overlapping labels may remain. Players have tested samples of story dialogue, combat and menus in both languages; full campaign review is still pending.
 
 ## Install or update
 
-1. Install/update **Gran Saga RU through 4game**. Start the official game once and let it download its initial data.
+1. Download and install **Gran Saga RU** from the [**official 4game page**](https://ru.4game.ru/gransaga/), then let 4game finish updating it. Start the official game once and let it download its initial data.
 2. Close the game.
-3. Download the **complete v0.4.2 ZIP** above and extract everything into a **new folder**.
+3. Download the **complete v0.4.5 ZIP** above and extract everything into a **new folder**.
 4. Run `GranSagaLanguages.exe`, select the actual game installation folder and click **Check / Verificar**.
 5. Select **Português BR** or **English**, click **Apply / Aplicar** and wait for confirmation.
 6. Launch the game through **4game**.
@@ -52,7 +51,9 @@ Downloads and installation remain manual. Preview versions consider published pr
 
 - **19 installer integration checks passed** using a simulated installation.
 - **10 update-checker checks passed**, including a live GitHub query.
-- Dialogue structure, formatting controls, unchanged resources and package hashes were checked.
+- Direct upgrades from v0.4.4, language switching and Russian restoration passed simulated-installation tests.
+- All 225 reviewed source strings were verified in both final translation packages; story resources were preserved byte for byte.
+- Launcher resize regression checks passed; package hashes and ZIP integrity were verified.
 
 The ZIP contains installation notes, test results and `COBERTURA-HISTORIA.csv` with coverage by dialogue group. File checks do not guarantee perfect translation or full in-game compatibility.
 

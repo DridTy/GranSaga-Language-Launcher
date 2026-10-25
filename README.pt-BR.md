@@ -8,30 +8,29 @@
 
 **TRADUÇÃO COMUNITÁRIA · PT-BR / ENGLISH · WINDOWS X64**
 
-`v0.4.2 PRÉVIA DE HISTÓRIA` · `GRAN SAGA RU / 4GAME` · `TRADUÇÃO PARCIAL`
+`v0.4.5 PRÉVIA DA TRADUÇÃO` · `GRAN SAGA RU / 4GAME` · `TRADUÇÃO PARCIAL`
 
-[**BAIXAR v0.4.2 — ZIP COMPLETO**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.2-story-preview/GranSagaLocalizer-v0.4.2-story-preview.zip) · [NOTAS DA VERSÃO](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.2-story-preview) · [GAMEBANANA](https://gamebanana.com/tools/24612)
+[**BAIXAR v0.4.5 — ZIP COMPLETO**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.5-review-preview/GranSagaLocalizer-v0.4.5-review-preview.zip) · [NOTAS DA VERSÃO](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.5-review-preview) · [GAMEBANANA](https://gamebanana.com/tools/24612)
 
-Instalador comunitário de mod de idioma para **Gran Saga RU**, com traduções em português brasileiro e inglês. Requer o cliente russo oficial instalado e atualizado pelo **4game**.
+Instalador comunitário de mod de idioma para **Gran Saga RU**, com traduções em português brasileiro e inglês. Requer o cliente russo oficial instalado e atualizado pelo [**4game — página oficial de Gran Saga RU**](https://ru.4game.ru/gransaga/).
 
-## Atualização da história
+## Atualização da tradução — v0.4.5
 
-A v0.4.2 amplia legendas de cenas, missões secundárias, conversas de personagens e outros diálogos da história, mantendo os menus ampliados.
+As **71.352 falas originalmente russas** do banco de história inspecionado estão traduzidas em português brasileiro e inglês. O banco contém 72.936 registros no total, incluindo 1.584 registros neutros.
 
-| Registros de diálogo | Português brasileiro | Inglês |
-|---|---:|---:|
-| Adicionados desde a v0.4.1 | 55.124 | 56.600 |
-| Traduzidos no banco de diálogos da história | 71.250 | 71.326 |
+- **v0.4.4:** mais 3.248 campos em PT-BR e 2.015 em inglês traduzidos em relação à v0.4.3.
+- **v0.4.5:** 225 textos-fonte da interface revisados nos dois idiomas, corrigindo **165 registros da interface em PT-BR e 209 em inglês**, além de **78 campos de tabelas NDB em PT-BR e 44 em inglês**.
+- Corrigidos os rastros da imagem do launcher ao maximizar ou redimensionar a janela.
 
-As contagens incluem falas repetidas e se referem ao banco de diálogos inspecionado, não a todos os textos do jogo. Inclui **157 registros de diálogo revisados manualmente nos dois idiomas**, além de correções em duas falas do tutorial de Liberação e na instrução de ataques automáticos.
+As mudanças da v0.4.5 melhoram traduções existentes; não acrescentam novos campos russos cobertos em relação à v0.4.4. As contagens incluem repetições. A cobertura da história refere-se ao banco de diálogos inspecionado, não a todos os recursos do jogo.
 
-A maioria das traduções é **automática e ainda precisa de revisão**. Podem aparecer textos em russo, frases estranhas, nomes inconsistentes ou rótulos cortados. O jogo não está totalmente traduzido nem revisado. Jogadores testaram trechos de diálogos e combate nos dois idiomas; a campanha inteira ainda não foi conferida em jogo.
+A maior parte inclui **tradução automática e ainda precisa de revisão**. Alguns textos incorporados a imagens continuam sem tradução. Podem aparecer frases estranhas, nomes inconsistentes e rótulos sobrepostos. Jogadores testaram trechos de diálogos, combate e menus nos dois idiomas; a revisão da campanha inteira continua pendente.
 
 ## Instalar ou atualizar
 
-1. Instale/atualize o **Gran Saga RU pelo 4game**. Abra o jogo oficial uma vez e aguarde o download dos dados iniciais.
+1. Baixe e instale **Gran Saga RU** pela [**página oficial do 4game**](https://ru.4game.ru/gransaga/) e aguarde o 4game concluir as atualizações. Abra o jogo oficial uma vez e aguarde o download dos dados iniciais.
 2. Feche o jogo.
-3. Baixe o **ZIP completo da v0.4.2** acima e extraia tudo em uma **pasta nova**.
+3. Baixe o **ZIP completo da v0.4.5** acima e extraia tudo em uma **pasta nova**.
 4. Execute `GranSagaLanguages.exe`, selecione a pasta real do jogo e clique em **Verificar / Check**.
 5. Escolha **Português BR** ou **English**, clique em **Aplicar / Apply** e aguarde a confirmação.
 6. Abra o jogo pelo **4game**.
@@ -52,7 +51,9 @@ O download e a instalação continuam manuais. Versões de prévia consideram pr
 
 - **19 testes de integração do instalador aprovados**, em instalação simulada.
 - **10 testes do verificador de atualizações aprovados**, incluindo uma consulta real ao GitHub.
-- Estrutura dos diálogos, códigos de formatação, recursos preservados e hashes do pacote conferidos.
+- Atualização direta da v0.4.4, troca de idiomas e restauração do russo aprovadas em instalação simulada.
+- Os 225 textos-fonte revisados foram confirmados nos dois pacotes finais; os recursos de história foram preservados byte a byte.
+- Testes de redimensionamento do launcher aprovados; hashes do pacote e integridade do ZIP conferidos.
 
 O ZIP inclui instruções, resultados dos testes e `COBERTURA-HISTORIA.csv`, com a cobertura por grupo de diálogos. As verificações dos arquivos não garantem tradução perfeita nem compatibilidade integral em jogo.
 
