@@ -6,13 +6,13 @@
 
 # Gran Saga Localizer
 
-**COMMUNITY TRANSLATION · PT-BR / ENGLISH · WINDOWS X64**
+**TRANSLATION · PT-BR / ENGLISH · WINDOWS X64**
 
 `v0.4.5 TRANSLATION PREVIEW` · `GRAN SAGA RU / 4GAME` · `PARTIAL TRANSLATION`
 
 [**DOWNLOAD v0.4.5 — COMPLETE ZIP**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.5-review-preview/GranSagaLocalizer-v0.4.5-review-preview.zip) · [RELEASE NOTES](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.5-review-preview) · [GAMEBANANA](https://gamebanana.com/tools/24612)
 
-A community language-mod installer for **Gran Saga RU**, with English and Brazilian Portuguese translations. Requires the official Russian client installed and updated through [**4game — official Gran Saga RU page**](https://ru.4game.ru/gransaga/).
+A language-mod installer for **Gran Saga RU**, with English and Brazilian Portuguese translations. Requires the official Russian client installed and updated through [**4game — official Gran Saga RU page**](https://ru.4game.ru/gransaga/).
 
 ## Translation update — v0.4.5
 
