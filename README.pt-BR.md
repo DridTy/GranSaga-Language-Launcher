@@ -8,24 +8,27 @@
 
 **TRADUÇÃO COMUNITÁRIA · PT-BR / ENGLISH / ESPAÑOL · WINDOWS X64**
 
-`v2.0.0` · `GRAN SAGA RU / 4GAME CIS` · `TRADUÇÃO EM REVISÃO`
+`v2.0.3 PRÉVIA` · `GRAN SAGA RU / 4GAME CIS` · `TRADUÇÃO EM REVISÃO`
 
-[**BAIXAR v2.0.0 — ZIP COMPLETO (10,7 MB)**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.0/GranSagaLocalizer-v2.0.0.zip) · [NOTAS DA VERSÃO](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v2.0.0) · [GAMEBANANA](https://gamebanana.com/tools/24612)
+[**BAIXAR v2.0.3 — ZIP COMPLETO (14,3 MB)**](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.3/GranSagaLocalizer-v2.0.3-preview.zip) · [NOTAS DA VERSÃO](https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v2.0.3) · [GAMEBANANA](https://gamebanana.com/tools/24612)
 
 Acompanhe a história de **Gran Saga RU** em português brasileiro, inglês ou espanhol. O Localizer traduz diálogos, histórico de falas, legendas de cenas e partes da interface, sem alterar a dublagem escolhida. Requer o cliente russo oficial instalado pelo [4game](https://ru.4game.ru/gransaga/).
 
-## Novidades da v2.0.0
+## Novidades da v2.0.3
 
-- **Espanhol agora disponível:** os três idiomas vêm no mesmo ZIP, com seletor de idioma no Localizer.
-- **Revisão da história:** diálogos do prólogo e dos episódios 2 e 3 do capítulo 4 revisados, com ajustes de falas e nomes.
-- **Livro de missões offline:** resumos de 312 episódios e glossário de 31 termos em cada idioma, acessíveis no navegador mesmo quando o resumo dentro do jogo está em russo.
-- **Verificação da instalação:** identifica a versão do jogo, a tradução aplicada e a disponibilidade de backup. Permite trocar de idioma ou restaurar o estado anterior, preservando áudio e resolução.
+- **Expansão da tradução PT-BR:** 1.503 novos registros de texto em 17 tabelas, incluindo resumos da história, objetivos de missões, eventos e diálogos de invocação.
+- **Livro de missões offline:** busca avançada nos resumos e no glossário existentes.
+- **Atualizações automáticas em segundo plano:** consulta o GitHub na abertura e a cada seis horas com a sessão iniciada, pelo Agendador de Tarefas do Windows.
+- **Restauração e compatibilidade:** novo botão **Restore Russian / Restaurar russo**, limpeza automática de arquivos de traduções anteriores e melhorias na instalação, backup e recuperação.
+- Melhorias na interface e correções de tradução. Inglês e espanhol continuam disponíveis no mesmo ZIP.
+
+A v2.0.0 introduziu o espanhol ao lado do PT-BR e do inglês, com um Livro de missões offline de 312 resumos de episódios e 31 termos de glossário por idioma.
 
 ## Como instalar
 
 > **Compatibilidade:** Gran Saga RU (4game CIS), versão `1.1.0.162217.874639` · Windows x64 · .NET Framework 4.8.
 
-1. Baixe o [ZIP completo da v2.0.0](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.0/GranSagaLocalizer-v2.0.0.zip) e extraia tudo em uma pasta fora do jogo.
+1. Baixe o [ZIP completo da v2.0.3](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.3/GranSagaLocalizer-v2.0.3-preview.zip) e extraia tudo em uma pasta permanente e gravável fora do jogo. Feche qualquer Localizer anterior.
 2. Abra o jogo pelo 4game pelo menos uma vez, conclua os downloads iniciais, mantenha o idioma dos textos em **russo** e feche o jogo.
 3. Abra `GranSagaLanguages.exe`. Se necessário, clique em **Procurar**, selecione a pasta que contém `GranSaga.exe` e `ProjectR` e clique em **Verificar novamente**.
 4. Escolha **Português BR**, **English** ou **Español**, clique em **Aplicar / Apply** e aguarde. O idioma instalado deve aparecer em verde.
@@ -33,17 +36,19 @@ Acompanhe a história de **Gran Saga RU** em português brasileiro, inglês ou e
 
 Mantenha todos os arquivos do ZIP juntos. Os arquivos **Source code** gerados pelo GitHub não são o instalador.
 
-**SHA-256 do ZIP (publicado na release):** `9d93946e580e3ba22142fe283c64c7e3aa5c1bb60d1d71d8e671aba715bfea0a` · [arquivo de verificação](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.0/GranSagaLocalizer-v2.0.0.zip.sha256).
+**SHA-256 do ZIP (publicado na release):** `acf06eafbdf541c4c62f16f84bb4217621d1cf86fcd40b84a146c39c6bbe027f` · [arquivo de verificação](https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.3/GranSagaLocalizer-v2.0.3-preview.zip.sha256).
 
 ## Atualizar ou restaurar
 
-Feche o jogo antes de trocar de idioma ou clicar em **Restaurar anterior**. A restauração recupera o estado anterior à primeira aplicação da v2.0.0: em uma instalação limpa, volta ao russo; se o Localizer reconheceu uma prévia PT-BR, restaura essa prévia. Preserve o backup e os arquivos da prévia.
+O Localizer consulta o GitHub na abertura e a cada seis horas com a sessão iniciada. Confere o SHA-256 publicado e a versão do executável antes de atualizar. Feche o Localizer se estiver em uso para permitir a troca. Use **Autoatualização** para desativar a rotina, inclusive antes de mover ou excluir a pasta. Atualizar o executável não aplica a tradução ao jogo; use **Aplicar** com o jogo fechado.
 
-Se o jogo receber outra atualização, confira a versão detectada pelo Localizer e consulte **Atualizações** para verificar se há uma edição compatível. Evite combinar mods de texto.
+Use **Restaurar russo** com o jogo fechado para remover traduções reconhecidas e voltar o texto ao russo, preservando a dublagem. Não é necessário aplicar a prévia antes. Preserve os backups: o Localizer só limpa arquivos conhecidos nas posições previstas; use **Recuperar** se a operação for interrompida.
+
+Se o jogo receber outra atualização, confira a versão detectada pelo Localizer e procure uma edição compatível. Evite combinar mods de texto.
 
 ## Cobertura e revisão
 
-A tradução inclui trechos automáticos em revisão. Alguns menus, objetivos, resumos e dicas de carregamento ainda podem aparecer em russo. Em espanhol, alguns rótulos podem aparecer em inglês ou sobrepostos. O Livro de missões do Localizer é independente dos resumos do jogo.
+A prévia foi testada em cópias isoladas; falta a validação da v2.0.3 em jogo. As 17 tabelas extras são específicas do PT-BR. A tradução inclui trechos automáticos em revisão. Alguns menus, objetivos, resumos e dicas de carregamento ainda podem aparecer em russo. Em espanhol, alguns rótulos podem aparecer em inglês ou sobrepostos. O Livro de missões do Localizer é independente dos resumos do jogo.
 
 [Relate um problema](https://github.com/DridTy/GranSaga-Language-Launcher/issues) informando a versão do jogo, a versão do Localizer, o idioma escolhido e a tela ou episódio. Uma captura sem informações pessoais ajuda na revisão.
 
